@@ -11,7 +11,7 @@ package to install.
 
 | File | What it is |
 |---|---|
-| [`DEV-PROCESS.md`](DEV-PROCESS.md) | how work is done: the prompt log, testing, documentation, code comments, the decision record, and what each folder holds |
+| [`DEV-PROCESS.md`](DEV-PROCESS.md) | how work is done: testing, documentation, code comments, the decision record, and what each folder holds |
 | [`STYLE-GUIDE.md`](STYLE-GUIDE.md) | how documentation is written, and the gates that hold a page to it |
 | [`admin/README.md`](admin/README.md) | what `admin/` holds |
 | [`sketch/README.md`](sketch/README.md) | that every file in `sketch/` is to be ignored |
@@ -36,13 +36,12 @@ project sets its own values in its copy.
 | [`admin/scripts/prose-gate.json`](admin/scripts/prose-gate.json) | its gated pages, tutorials, contributor pages, own spellings and internal records |
 | [`.vale.ini`](.vale.ini) | the Google rules its pages show to be wrong, demoted with their counts |
 | [`accept.txt`](.vale/styles/config/vocabularies/House/accept.txt) | the terms its pages use that the dictionary lacks |
-| [`.gitattributes`](.gitattributes) | the prompt log's merge driver, added to the project's own |
 | [`.gitignore`](.gitignore) | the Vale entries at its end, added to the project's own |
 
 `DEV-PROCESS.md` names the rest, which a project writes for itself:
 the agent guide `AGENTS.md`, with `CLAUDE.md` a link to it, the
-decision record `ADR.md`, the prompt log `sketch/PROMPT-LOG.md`, and
-`docs/`.
+decision record `ADR.md`, and `docs/`. A project keeps no prompt log
+in its repository, in `sketch/` or anywhere else.
 
 ## Adopting
 
@@ -67,8 +66,6 @@ decision record `ADR.md`, the prompt log `sketch/PROMPT-LOG.md`, and
    ```
 
 5. Point git at the hook with `git config core.hooksPath .githooks`.
-6. Create `sketch/PROMPT-LOG.md` under a `# Prompt log` heading, and
-   follow the [prompt logging rules](DEV-PROCESS.md#the-prompt-log).
 
 To take an update, merge the changes a project wants into its copies.
 A script that gains a configuration key here gives it a default, so an
